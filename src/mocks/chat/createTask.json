@@ -1,0 +1,67 @@
+{
+    "response": "Mock: I can help you create a Task. I will analyze the endpoint and prepare the request now.",
+    "toolCalls": [
+        {
+            "name": "createTask",
+            "args": {
+                "mode": "analyze",
+                "endpoint": {
+                    "action": "dstask_v1.openapi_createTasks",
+                    "method": "POST",
+                    "baseUrl": "{3DSpace}/resources/v1/modeler",
+                    "pathTemplate": "/tasks",
+                    "pathParams": {},
+                    "queryParams": {},
+                    "headers": {},
+                    "body": {
+                        "data": [
+                            {
+                                "type": "Task",
+                                "title": "task-1",
+                                "dataelements": {
+                                    "title": "task-1"
+                                }
+                            }
+                        ]
+                    },
+                    "required": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "missing": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "suggestions": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            {
+                                "name": "SecurityContext",
+                                "description": "The Security Context setting for the web request."
+                            },
+                            {
+                                "name": "ENO_CSRF_TOKEN",
+                                "description": "The ENOVIA CSRF token which is typically required for update oerations."
+                            }
+                        ]
+                    },
+                    "redirect": {
+                        "enabled": true,
+                        "maxRedirects": 5
+                    },
+                    "readyToExecute": false
+                },
+                "result": null
+            }
+        }
+    ]
+}

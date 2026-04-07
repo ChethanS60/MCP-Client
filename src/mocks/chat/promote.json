@@ -1,0 +1,61 @@
+{
+    "response": "Mock: I can help you to promote the item. I will analyze the endpoint and prepare the request now.",
+    "toolCalls": [
+        {
+            "name": "promote",
+            "args": {
+                "mode": "analyze",
+                "endpoint": {
+                    "action": "dseng_v1.openapi_promote_EngItem",
+                    "method": "POST",
+                    "baseUrl": "{3DSpace}/resources/v1/modeler/dseng",
+                    "pathTemplate": "/dseng:EngItem/{PID}/dseng:promote",
+                    "pathParams": {
+                        "PID": "eng-1"
+                    },
+                    "queryParams": {},
+                    "headers": {},
+                    "body": {},
+                    "required": {
+                        "params": [
+                            "PID"
+                        ],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "missing": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "suggestions": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            {
+                                "name": "SecurityContext",
+                                "description": "Role.Organization.CollabSpace value Ex:VPLMProjectLeader.MyCompany.Default"
+                            },
+                            {
+                                "name": "ENO_CSRF_TOKEN",
+                                "description": "csrf token. You can get it from 3DSpace/resources/v1/application/CSRF"
+                            }
+                        ]
+                    },
+                    "redirect": {
+                        "enabled": true,
+                        "maxRedirects": 5
+                    },
+                    "readyToExecute": false
+                },
+                "result": null
+            }
+        }
+    ]
+}

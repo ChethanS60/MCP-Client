@@ -1,0 +1,66 @@
+{
+    "response": "Mock: I can help you create a new engineering item. I will analyze the endpoint and prepare the request now.",
+    "toolCalls": [
+        {
+            "name": "create",
+            "args": {
+                "mode": "analyze",
+                "endpoint": {
+                    "action": "dseng_v1.openapi_dseng_EngItem",
+                    "method": "POST",
+                    "baseUrl": "{3DSpace}/resources/v1/modeler/dseng",
+                    "pathTemplate": "/dseng:EngItem",
+                    "pathParams": {},
+                    "queryParams": {},
+                    "headers": {},
+                    "body": {
+                        "items": [
+                            {
+                                "type": "VPMReference",
+                                "attributes": {
+                                    "title": "eng-1"
+                                }
+                            }
+                        ]
+                    },
+                    "required": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "missing": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "suggestions": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            {
+                                "name": "SecurityContext",
+                                "description": "Role.Organization.CollabSpace value Ex:VPLMProjectLeader.MyCompany.Default"
+                            },
+                            {
+                                "name": "ENO_CSRF_TOKEN",
+                                "description": "csrf token. You can get it from 3DSpace/resources/v1/application/CSRF"
+                            }
+                        ]
+                    },
+                    "redirect": {
+                        "enabled": true,
+                        "maxRedirects": 5
+                    },
+                    "readyToExecute": false
+                },
+                "result": null
+            }
+        }
+    ]
+}

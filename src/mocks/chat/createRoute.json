@@ -1,0 +1,76 @@
+{
+    "response": "Mock: I can help you create a Route. I will analyze the endpoint and prepare the request now.",
+    "toolCalls": [
+        {
+            "name": "createRoute",
+            "args": {
+                "mode": "analyze",
+                "endpoint": {
+                    "action": "dsroute_v1.openapi_POST_dsrt_Routes_Create",
+                    "method": "POST",
+                    "baseUrl": "{3DSpace}/resources/v1/modeler/dsrt",
+                    "pathTemplate": "/routes",
+                    "pathParams": {},
+                    "queryParams": {},
+                    "headers": {},
+                    "body": {
+                        "data": [
+                            {
+                                "title": "route-2"
+                            }
+                        ]
+                    },
+                    "required": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "missing": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "suggestions": {
+                        "params": [],
+                        "body": [
+                            "name",
+                            "description",
+                            "routeBasePurpose",
+                            "AutoStopOnRejection",
+                            "routeCompletionAction",
+                            "DemoteOnRejection",
+                            "attRestrictMembers",
+                            "preserveTaskOwner",
+                            "requiresEsign",
+                            "templateId",
+                            "contentIds",
+                            "tasks"
+                        ],
+                        "headers": [
+                            {
+                                "name": "SecuritContext",
+                                "description": "Security context the logged in user is using like ctx::RoleValue.OrganizationValue.CollaborativeSpaceValue"
+                            },
+                            {
+                                "name": "ENO_CSRF_TOKEN",
+                                "description": "The ENOVIA CSRF token which is typically required for update oerations."
+                            }
+                        ]
+                    },
+                    "redirect": {
+                        "enabled": true,
+                        "maxRedirects": 5
+                    },
+                    "readyToExecute": false
+                },
+                "result": null
+            }
+        }
+    ]
+}

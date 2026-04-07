@@ -1,0 +1,71 @@
+{
+    "response": "Mock: I can help I can help you to promote the Route. I will analyze the endpoint and prepare the request now.",
+    "toolCalls": [
+        {
+            "name": "promoteRoute",
+            "args": {
+                "mode": "analyze",
+                "endpoint": {
+                    "action": "dslc_lifecycle_v1.openapi_changeState",
+                    "method": "POST",
+                    "baseUrl": "{3DSpace}/resources/v1/modeler/dslc",
+                    "pathTemplate": "/maturity/changeState",
+                    "pathParams": {},
+                    "queryParams": {},
+                    "headers": {},
+                    "body": {
+                        "data": [
+                            {
+                                "id": "task-2",
+                                "nextState": "IN_WORK"
+                            }
+                        ]
+                    },
+                    "required": {
+                        "params": [],
+                        "body": [
+                            "data"
+                        ],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "missing": {
+                        "params": [],
+                        "body": [],
+                        "headers": [
+                            "SecurityContext",
+                            "ENO_CSRF_TOKEN"
+                        ]
+                    },
+                    "suggestions": {
+                        "params": [],
+                        "body": [
+                            "identifier",
+                            "type",
+                            "source",
+                            "relativePath"
+                        ],
+                        "headers": [
+                            {
+                                "name": "SecurityContext",
+                                "description": "Security context the logged in user is using like ctx::RoleValue.OrganizationValue.CollaborativeSpaceValue"
+                            },
+                            {
+                                "name": "ENO_CSRF_TOKEN",
+                                "description": "CSRF token could be obtained from dedicated web service /resources/v1/application/CSRF/"
+                            }
+                        ]
+                    },
+                    "redirect": {
+                        "enabled": true,
+                        "maxRedirects": 5
+                    },
+                    "readyToExecute": false
+                },
+                "result": null
+            }
+        }
+    ]
+}

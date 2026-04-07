@@ -1,0 +1,51 @@
+{
+  "response": "Mock: I can help you create a document. I will analyze the endpoint and prepare the request now.",
+  "toolCalls": [
+    {
+      "name": "createDocument",
+      "args": {
+        "mode": "analyze",
+        "endpoint": {
+          "action": "dscdoc_v1.openapi_createDocument",
+          "method": "POST",
+          "baseUrl": "{3DSpace}/resources/v1/modeler/",
+          "pathTemplate": "/documents",
+          "pathParams": {},
+          "queryParams": {},
+          "headers": {},
+          "body": {},
+          "required": {
+            "params": [],
+            "body": [],
+            "headers": [
+              "ENO_CSRF_TOKEN"
+            ]
+          },
+          "missing": {
+            "params": [],
+            "body": [],
+            "headers": [
+              "ENO_CSRF_TOKEN"
+            ]
+          },
+          "suggestions": {
+            "params": [],
+            "body": [],
+            "headers": [
+              {
+                "name": "ENO_CSRF_TOKEN",
+                "description": "The ENOVIA CSRF token which is typically required for update operations. Retrieve using {server}/resources/v1/application/CSRF"
+              }
+            ]
+          },
+          "redirect": {
+            "enabled": true,
+            "maxRedirects": 5
+          },
+          "readyToExecute": false
+        },
+        "result": null
+      }
+    }
+  ]
+}
